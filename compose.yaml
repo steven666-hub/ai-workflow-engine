@@ -1,0 +1,9 @@
+services:
+  workflow:
+    build: .
+    ports: ["127.0.0.1:8001:8001"]
+    environment:
+      WORKFLOW_DB: /data/workflows.db
+    volumes: ["workflow-data:/data"]
+volumes:
+  workflow-data:
